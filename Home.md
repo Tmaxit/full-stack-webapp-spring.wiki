@@ -1,6 +1,6 @@
 Welcome to the full-stack-webapp-spring wiki!
 [2022-11-03 Thu.]
-1. Jenkins Install and Initial Setting
+1. Jenkins Install and Initial Setting  
     1-1. http://{SERVER}:28080
 
 [향후 계획]
